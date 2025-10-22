@@ -8,6 +8,7 @@ import Experience from "./mains/Experience.tsx";
 import Project from "./mains/Project.tsx";
 import Skills from "./mains/Skills.tsx";
 import Interests from "./mains/Interests.tsx";
+import Credits from "./mains/Credits.tsx";
 import { Nav as StyledNav } from "./styled/Nav";
 import { Wrapper as StyledWrapper } from "./styled/Wrapper";
 import { Header as StyledHeader } from "./styled/Header";
@@ -35,6 +36,7 @@ export default function Root() {
                         <Route path="/projects" element={<Project />} />
                         <Route path="/skills" element={<Skills />} />
                         <Route path="/interests" element={<Interests />} />
+                        <Route path="/credits" element={<Credits/>} />
                     </Routes>
                 </StyledMain>
             </StyledContainer>

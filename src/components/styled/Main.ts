@@ -8,6 +8,7 @@ export const Main = styled.main`
     border-radius: calc(0.5vh);
     text-align: center;
     margin: 0 auto;
+
     
     p {
      font-size: calc(1vw + 0.5vh);
@@ -29,9 +30,9 @@ export const Main = styled.main`
         text-align: left;
 
         section {
-            margin-bottom: 3vh;                      /* creates room between each role */
+            margin-bottom: 3vh;                      
             padding-bottom: 1vh;
-            border-bottom: 2px solid #ccc;           /* adds a divider between expriences 2px so its visible on all devices */
+            border-bottom: 2px solid #ccc;          
         }
         
         

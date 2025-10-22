@@ -6,6 +6,7 @@ export const Container = styled.div`
     flex-direction: row;
     gap: calc(2vw);
     margin-top: calc(2vh);
+    height: 150vh;
     
     
     @media (max-width: 760px) {
